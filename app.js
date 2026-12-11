@@ -705,7 +705,7 @@
   });
 
   // Direct HTTP CDN Auto-Sync (GitHub Repo + jsDelivr Global CDN — 0ms Instant Streaming)
-  const GITHUB_USER = "bhavya755557-beep";
+  const GITHUB_USER = "Pulsemusic7557";
   const GITHUB_REPO = "Pulse-music-1";
 
   async function syncDirectCloudLibrary() {
